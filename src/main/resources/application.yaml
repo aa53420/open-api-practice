@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: open-api-practice
+  security:
+    user:
+      name: admin
+      password: secret
+
+jwt:
+  secret: open-api-practice-secret-key-must-be-at-least-256-bits-long
+  expiration-ms: 3600000  # 1시간
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui
+    enabled: true
+
+scalar:
+  path: /scalar
+  url: /v3/api-docs
+  enabled: true
+  theme: purple

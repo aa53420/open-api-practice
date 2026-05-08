@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Redoc | Open API Practice</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body { margin: 0; padding: 0; }
+    </style>
+    <script src="/webjars/redoc/2.5.0/bundles/redoc.standalone.js" defer></script>
+  </head>
+  <body>
+    <div id="redoc-container"></div>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        window.Redoc.init('/v3/api-docs', {
+          theme: {
+            colors: {
+              primary: { main: '#6B46C1' }
+            },
+            typography: {
+              fontSize: '15px',
+              fontFamily: 'Inter, sans-serif',
+              headings: { fontFamily: 'Inter, sans-serif' }
+            },
+            sidebar: {
+              backgroundColor: '#1a1a2e',
+              textColor: '#ffffff'
+            }
+          }
+        }, document.getElementById('redoc-container'))
+      })
+    </script>
+  </body>
+</html>
